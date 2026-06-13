@@ -51,6 +51,10 @@ Currently, I serve as the **Head of the Events Department (Etkinlik Departmanı 
 
 * **Head of Events Department** at ULUDOTT. Successfully directed the logistics, corporate outreach, and sponsorship acquisition for major regional events like **ULUJAM 2026** and the **Indie Oyun Zirvesi**.
 * **Creative Ventures:** Constructing "Makus Talih," an alternative history universe set in 1920s Turkey, actively adapting lore into screenplays and short films
+---
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BatuhanOzdemir7&layout=compact&theme=radical" />
+</div>
 
 <div align="center">
   <br>
