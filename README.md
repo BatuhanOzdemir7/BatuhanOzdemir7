@@ -3,7 +3,7 @@
 
 ### Computer Engineering Student | Full-Stack Developer | Algorithm & Simulation Enthusiast
 
-I am a highly motivated second-year Computer Engineering student (High Honors, GPA: 3.73) at Bursa Uludağ University. Building on a strong foundation in Object-Oriented Programming, I combine analytical skills with hands-on software development experience. I am adept at designing computational simulations, building web platforms from scratch, and developing full-stack architectures.
+I'm a third-year Computer Engineering student at Bursa Uludağ University (High Honors, GPA: 3.80/4.00), focused on full-stack software development. I work with Java, Spring Boot, Angular, C# and Python, with an interest in maintainable architecture and data security.
 
 Currently, I serve as the **Head of the Events Department (Etkinlik Departmanı Başkanı)** at ULUDOTT (Digital Game Design Community), where I lead initiatives like ULUJAM 2026 and indie game summits. I also recently completed the rigorous Sabancı & Aksigorta Advanced Java Programming training program.
 
@@ -35,17 +35,23 @@ Currently, I serve as the **Head of the Events Department (Etkinlik Departmanı 
 ## 🚀 Featured Projects & Research
 
 ### 💻 Software & Web Development
+- **DentalOS:** Developed a multi-tenant dental clinic management platform during my internship at ECD Bilişim, using Spring Boot, PostgreSQL, Angular and Unity WebGL. Worked on tenant isolation, role-based access and data security.
 * **FISH # NET:** Developed a robust full-stack web application utilizing Spring Boot for backend architecture and Angular for a dynamic frontend interface.
 * **Nanarname (Cinema Review Platform):** Spearheaded the frontend architecture and co-developed the Python/Django backend. Integrated an in-memory NLP machine learning pipeline for real-time text classification, profanity filtering, and statistical outlier detection.
 
 ### 🔬 Academic Research & Algorithms
+- **TÜBİTAK 2209-B proposal:** Submitted as the applicant. The proposed study, planned at Bursa Uludağ University and TOFAŞ, aims to compare pedestrian and vehicle detection and multi-object tracking methods on autonomous-driving datasets. Work has not yet started.
 * **TÜBİTAK 2209-A LRS Route Optimization:** Project Lead for conceptualizing a custom algorithmic framework for optimal route calculation and capacity forecasting for Yalova City's light rail system.
 * **Electoral System Fairness Simulation:** Developed a custom "Iterative Equity Model" algorithm (C# & Python) to minimize representation error, mathematically demonstrating superiority during high volatility phases through empirical case studies.
 
 ### 🎮 Game Development
 * **SalaşDönerciSim:** Currently developing a Unity-based restaurant management simulation game featuring custom player movement scripts, AI NavMesh integration, and ProBuilder environment modeling.
 
----
+### 🧩 Selected Repositories
+- [Graph Visualizer](https://github.com/BatuhanOzdemir7/graph-visualizer) — Interactive graph tool featuring Dijkstra's shortest-path algorithm.
+- [Cutout Studio](https://github.com/BatuhanOzdemir7/rig-animation-editor) — 2D cut-out rigging and animation tool built with Python and PyQt6.
+- [Distributed ROS 2 Robotics](https://github.com/BatuhanOzdemir7/distributed-ros2-robotics) — A six-person project exploring timing and fault resilience in distributed mobile robotics.
+    - ---
 
 ## 🌍 Community & Leadership
 
