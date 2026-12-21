@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://batuhanozdemir7.github.io/BatuhanOzdemir7-Portfolio/"><img src="./assets/portfolio-link.svg" alt="Portfolio" /></a>
   &nbsp;
-  <a href="https://linkedin.com/in/batuhan-ozdemir7"><img src="./assets/linkedin-link.svg" alt="LinkedIn" /></a>
+  <a href="https://linkedin.com/in/batuhan-özdemir7"><img src="./assets/linkedin-link.svg" alt="LinkedIn" /></a>
   &nbsp;
   <a href="mailto:batuhan77demir@gmail.com"><img src="./assets/email-link.svg" alt="Email" /></a>
 </p>
