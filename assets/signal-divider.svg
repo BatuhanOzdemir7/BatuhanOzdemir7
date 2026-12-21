@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="25" viewBox="0 0 1100 25" aria-hidden="true">
+  <defs>
+    <linearGradient id="fade"><stop stop-color="#32cbbd" stop-opacity="0"/><stop offset=".3" stop-color="#32cbbd" stop-opacity=".75"/><stop offset=".7" stop-color="#32cbbd" stop-opacity=".75"/><stop offset="1" stop-color="#32cbbd" stop-opacity="0"/></linearGradient>
+    <style>.travel{animation:flow 5s ease-in-out infinite}@keyframes flow{0%{transform:translateX(-390px);opacity:0}15%{opacity:.9}80%{opacity:.9}100%{transform:translateX(390px);opacity:0}}@media(prefers-reduced-motion:reduce){.travel{display:none}}</style>
+  </defs>
+  <path d="M8 12.5H502L511 7H532L541 12.5H559L568 18H589L598 12.5H1092" fill="none" stroke="url(#fade)" stroke-width="1.2"/>
+  <path d="M550 6L556 12.5L550 19L544 12.5Z" fill="#5ef8e6"/>
+  <rect x="529" y="11" width="42" height="3" rx="1.5" fill="#a8fff1" class="travel"/>
+</svg>

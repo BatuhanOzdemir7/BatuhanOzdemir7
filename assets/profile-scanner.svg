@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="340" viewBox="0 0 1100 340" role="img" aria-labelledby="name details">
+  <title id="name">Batuhan Özdemir — engineering profile</title>
+  <desc id="details">Computer Engineering student and Full-Stack Developer at Bursa Uludağ University, with a 3.80 out of 4.00 GPA and High Honors. An animated radar and moving scanline decorate the profile.</desc>
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#07101a"/><stop offset="1" stop-color="#0a1b26"/>
+    </linearGradient>
+    <radialGradient id="halo"><stop stop-color="#123e50" stop-opacity=".82"/><stop offset="1" stop-color="#07111b" stop-opacity="0"/></radialGradient>
+    <linearGradient id="line" x1="0" x2="1"><stop stop-color="#59e5f2" stop-opacity="0"/><stop offset=".5" stop-color="#66f7ee"/><stop offset="1" stop-color="#59e5f2" stop-opacity="0"/></linearGradient>
+    <linearGradient id="band" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#44e1e8" stop-opacity="0"/><stop offset=".91" stop-color="#44e1e8" stop-opacity=".045"/><stop offset="1" stop-color="#7bf9f1" stop-opacity=".38"/></linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4fffe1" stop-opacity="0"/><stop offset="1" stop-color="#4fffe1" stop-opacity=".74"/></linearGradient>
+    <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#203b48" stroke-width=".65"/></pattern>
+    <clipPath id="screen"><rect x="2" y="2" width="1096" height="336" rx="20"/></clipPath>
+    <clipPath id="radar"><circle cx="127" cy="147" r="69"/></clipPath>
+    <clipPath id="orbitClip"><circle cx="973" cy="147" r="69"/></clipPath>
+    <style>
+      .mono{font-family:Consolas,'Liberation Mono',monospace}
+      .sans{font-family:Arial,Helvetica,sans-serif}
+      .scan{animation:scan 7s linear infinite}
+      .radar{transform-origin:127px 147px;animation:rotation 5.5s linear infinite}
+      .orbit{transform-origin:973px 147px;animation:rotation 10s linear infinite reverse}
+      .pulse{animation:pulse 2.6s ease-in-out infinite}
+      .packet{animation:packet 3.5s ease-in-out infinite}
+      @keyframes scan{from{transform:translateY(-48px)}to{transform:translateY(360px)}}
+      @keyframes rotation{to{transform:rotate(360deg)}}
+      @keyframes pulse{0%,100%{opacity:.42}50%{opacity:1}}
+      @keyframes packet{0%{transform:translateX(0);opacity:0}15%{opacity:1}85%{opacity:1}100%{transform:translateX(362px);opacity:0}}
+      @media(prefers-reduced-motion:reduce){.scan,.radar,.orbit,.pulse,.packet{animation:none}.scan,.packet{display:none}}
+    </style>
+  </defs>
+  <g clip-path="url(#screen)">
+    <rect width="1100" height="340" fill="url(#base)"/>
+    <rect width="1100" height="340" fill="url(#grid)" opacity=".5"/>
+    <ellipse cx="550" cy="150" rx="486" ry="224" fill="url(#halo)"/>
+    <path d="M0 72H200L249 120H851L900 72H1100M0 221H200L249 173H851L900 221H1100" fill="none" stroke="#244553" stroke-width="1" opacity=".8"/>
+    <path d="M0 79H177L226 128H244M856 128H874L923 79H1100M0 214H177L226 165H244M856 165H874L923 214H1100" fill="none" stroke="#75f4e8" stroke-width="1" opacity=".23"/>
+    <!-- top identity strip -->
+    <rect x="26" y="19" width="1048" height="36" rx="8" fill="#0a1822" stroke="#264657"/>
+    <circle cx="47" cy="37" r="3.5" fill="#64f6c2" class="pulse"/>
+    <text x="61" y="41.5" class="mono" fill="#a0c4cf" font-size="12" letter-spacing="1.1">ENGINEERING PROFILE</text>
+    <text x="550" y="42" text-anchor="middle" class="mono" fill="#6af5e9" font-size="13.5" letter-spacing="1.5">@BatuhanOzdemir7</text>
+    <text x="1055" y="41.5" text-anchor="end" class="mono" fill="#a0c4cf" font-size="12" letter-spacing="1">BURSA · TÜRKİYE</text>
+
+    <!-- left radar -->
+    <g fill="none" stroke="#315866">
+      <circle cx="127" cy="147" r="77" stroke-dasharray="2 9"/>
+      <circle cx="127" cy="147" r="69" stroke="#3e9f9e" stroke-width="1.2"/>
+      <circle cx="127" cy="147" r="47"/><circle cx="127" cy="147" r="24"/>
+      <path d="M58 147H196M127 78V216M78 98L176 196M78 196L176 98" opacity=".66"/>
+      <path d="M127 70v10M127 214v10M50 147h10M194 147h10" stroke="#67f8e7" stroke-width="2"/>
+    </g>
+    <g clip-path="url(#radar)">
+      <g class="radar">
+        <path d="M127 147L62 121A70 70 0 0 1 127 77Z" fill="url(#beam)" opacity=".75"/>
+        <path d="M127 147V77" stroke="#98fff0" stroke-width="1.6"/>
+      </g>
+    </g>
+    <g fill="#7cfff1">
+      <circle cx="154" cy="113" r="3.3" class="pulse"/>
+      <circle cx="101" cy="172" r="2.8" class="pulse"/>
+      <circle cx="143" cy="183" r="2.5"/>
+      <circle cx="127" cy="147" r="3.5"/>
+    </g>
+
+    <!-- balanced right orbital schematic -->
+    <g fill="none" stroke="#315866">
+      <circle cx="973" cy="147" r="77" stroke-dasharray="2 9"/>
+      <circle cx="973" cy="147" r="69" stroke="#3e9f9e" stroke-width="1.2"/>
+      <circle cx="973" cy="147" r="45" stroke-dasharray="4 6"/>
+      <circle cx="973" cy="147" r="20"/>
+      <path d="M904 147H1042M973 78V216" opacity=".72"/>
+      <path d="M973 70v10M973 214v10M896 147h10M1040 147h10" stroke="#67f8e7" stroke-width="2"/>
+    </g>
+    <g class="orbit" clip-path="url(#orbitClip)">
+      <ellipse cx="973" cy="147" rx="49" ry="22" transform="rotate(-40 973 147)" fill="none" stroke="#4cf2d7" stroke-width="1.6"/>
+      <ellipse cx="973" cy="147" rx="49" ry="22" transform="rotate(40 973 147)" fill="none" stroke="#4db6dc" stroke-width="1.2"/>
+      <circle cx="1011" cy="115" r="3.5" fill="#a1fff5"/>
+      <circle cx="935" cy="115" r="2.8" fill="#67bbfa"/>
+    </g>
+    <circle cx="973" cy="147" r="6" fill="#71f1de" class="pulse"/>
+    <circle cx="973" cy="147" r="13" fill="none" stroke="#5af3df" opacity=".35"/>
+
+    <!-- centered name: always visible, motion never obscures the type -->
+    <path d="M258 81H286M258 81V99M842 81H814M842 81V99M258 196H286M258 196V178M842 196H814M842 196V178" fill="none" stroke="#56bbcb" stroke-width="1.7"/>
+    <text x="550" y="121" text-anchor="middle" class="mono" fill="#7ff8eb" font-size="12.5" letter-spacing="4">COMPUTER ENGINEERING</text>
+    <text x="550" y="170" text-anchor="middle" class="sans" fill="#f2faff" font-size="53" font-weight="800" letter-spacing="-1.6">Batuhan Özdemir</text>
+    <text x="550" y="194" text-anchor="middle" class="sans" fill="#c6dce5" font-size="17" font-weight="500">Full-Stack Developer · Algorithm &amp; Simulation Enthusiast</text>
+    <rect x="344" y="219" width="412" height="3" rx="1.5" fill="#204650"/>
+    <rect x="344" y="219" width="412" height="3" rx="1.5" fill="url(#line)" opacity=".65"/>
+    <rect x="344" y="218" width="46" height="5" rx="2.5" fill="#9bfdf0" class="packet"/>
+
+    <!-- factual status strip -->
+    <g class="sans" text-anchor="middle">
+      <rect x="26" y="249" width="342" height="67" rx="11" fill="#0c2029" stroke="#2c5964"/>
+      <rect x="379" y="249" width="342" height="67" rx="11" fill="#0e242d" stroke="#3c8c89"/>
+      <rect x="732" y="249" width="342" height="67" rx="11" fill="#0c2029" stroke="#2c5964"/>
+      <text x="197" y="272" class="mono" fill="#8cb6c5" font-size="11.5" letter-spacing="1.2">UNIVERSITY</text>
+      <text x="197" y="294" fill="#e8f5fa" font-size="17.5" font-weight="700">Bursa Uludağ University</text>
+      <text x="197" y="307" fill="#8eb0bf" font-size="10.5">3rd-year student</text>
+      <text x="550" y="272" class="mono" fill="#8ce7d7" font-size="11.5" letter-spacing="1.2">ACADEMIC GPA</text>
+      <text x="550" y="294" fill="#a4fff0" font-size="23" font-weight="800">3.80 / 4.00</text>
+      <text x="550" y="307" fill="#b0d6d9" font-size="10.5">High Honors</text>
+      <text x="903" y="272" class="mono" fill="#8cb6c5" font-size="11.5" letter-spacing="1.2">ENGINEERING FOCUS</text>
+      <text x="903" y="294" fill="#e8f5fa" font-size="17.5" font-weight="700">Full-Stack &amp; Algorithms</text>
+      <text x="903" y="307" fill="#8eb0bf" font-size="10.5">Security · Simulation</text>
+    </g>
+    <g class="scan" pointer-events="none">
+      <rect x="2" y="0" width="1096" height="47" fill="url(#band)"/>
+      <path d="M22 47H1078" stroke="url(#line)" stroke-width="1.35" opacity=".75"/>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1098" height="338" rx="20" fill="none" stroke="#31596a" stroke-width="2"/>
+  <path d="M2 27V8Q2 2 8 2H31M1069 2H1092Q1098 2 1098 8V27M2 313V332Q2 338 8 338H31M1069 338H1092Q1098 338 1098 332V313" fill="none" stroke="#63e8df" stroke-width="2.2"/>
+</svg>

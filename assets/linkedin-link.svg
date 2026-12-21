@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="155" height="38" viewBox="0 0 155 38" aria-label="LINKEDIN">
+    <defs><linearGradient id="b"><stop stop-color="#0c1d29"/><stop offset="1" stop-color="#10333b"/></linearGradient></defs>
+    <rect x="1" y="1" width="153" height="36" rx="7" fill="url(#b)" stroke="#327482" stroke-width="1.5"/>
+    <path d="M1 13V4Q1 1 4 1H14M141 37H151Q154 37 154 34V25" stroke="#68f4de" stroke-width="1.4" fill="none"/>
+    <g transform="translate(13 12)" fill="none" stroke="#82f8e8" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="-1" width="15" height="15" rx="2"/><path d="M4.5 5v6M4.5 2.5v.2M8.5 11V5h0V11M8.5 7c3-4 5-1 5 2v2"/></g>
+    <text x="81.5" y="23" text-anchor="middle" fill="#cfefef" font-family="Consolas,'Liberation Mono',monospace" font-size="12" font-weight="700" letter-spacing=".9">LINKEDIN</text>
+  </svg>

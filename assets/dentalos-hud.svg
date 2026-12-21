@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="246" viewBox="0 0 1100 246" role="img" aria-labelledby="title desc">
+  <title id="title">DentalOS — multi-tenant dental clinic management platform</title>
+  <desc id="desc">Angular frontend with Unity WebGL visualization; Spring Boot backend with JWT and RBAC; PostgreSQL database with row-level security. Built during a Full-Stack Development internship at ECD Bilişim.</desc>
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#09141e"/><stop offset="1" stop-color="#0b2530"/></linearGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#1c3c48" stroke-width=".7" opacity=".7"/></pattern>
+    <style>.mono{font-family:Consolas,'Liberation Mono',monospace}.sans{font-family:Arial,Helvetica,sans-serif}.signal{animation:signal 2s ease-in-out infinite}@keyframes signal{50%{opacity:.35}}@media(prefers-reduced-motion:reduce){.signal{animation:none}}</style>
+  </defs>
+  <rect x="1" y="1" width="1098" height="244" rx="16" fill="url(#base)" stroke="#31596a" stroke-width="2"/>
+  <rect x="2" y="2" width="1096" height="242" rx="15" fill="url(#grid)" opacity=".7"/>
+  <path d="M22 21H95M1005 21H1078M22 225H95M1005 225H1078" stroke="#62ede5" stroke-width="2"/>
+  <text x="550" y="30" text-anchor="middle" class="mono" font-size="12" letter-spacing="2.5" fill="#78eadf">FEATURED PROJECT · ECD BİLİŞİM</text>
+  <text x="550" y="77" text-anchor="middle" class="sans" font-size="42" font-weight="800" fill="#f1faff">DentalOS</text>
+  <text x="550" y="102" text-anchor="middle" class="sans" font-size="17" fill="#b8dbe2">Multi-tenant dental clinic management platform</text>
+
+  <path d="M365 166H398M702 166H735" stroke="#71f0dc" stroke-width="1.5" stroke-dasharray="5 4" class="signal"/>
+  <path d="M393 161L398 166L393 171M370 161L365 166L370 171M730 161L735 166L730 171M707 161L702 166L707 171" stroke="#71f0dc" fill="none" stroke-width="1.4"/>
+  <g text-anchor="middle" class="sans">
+    <rect x="50" y="130" width="315" height="72" rx="10" fill="#102832" stroke="#34636f"/>
+    <rect x="398" y="130" width="304" height="72" rx="10" fill="#102d36" stroke="#428985"/>
+    <rect x="735" y="130" width="315" height="72" rx="10" fill="#102832" stroke="#34636f"/>
+    <text x="207.5" y="150" class="mono" font-size="10.5" letter-spacing="1.5" fill="#9fd2db">PRESENTATION</text>
+    <text x="207.5" y="172" font-size="18" font-weight="700" fill="#f1faff">Angular + Unity WebGL</text>
+    <text x="207.5" y="190" font-size="12" fill="#a6c4cf">Interactive clinical 3D interface</text>
+    <text x="550" y="150" class="mono" font-size="10.5" letter-spacing="1.5" fill="#a2eee0">APPLICATION</text>
+    <text x="550" y="172" font-size="18" font-weight="700" fill="#a8fff0">Spring Boot</text>
+    <text x="550" y="190" font-size="12" fill="#b1d3d8">REST APIs · JWT · RBAC</text>
+    <text x="892.5" y="150" class="mono" font-size="10.5" letter-spacing="1.5" fill="#9fd2db">DATA</text>
+    <text x="892.5" y="172" font-size="18" font-weight="700" fill="#f1faff">PostgreSQL</text>
+    <text x="892.5" y="190" font-size="12" fill="#a6c4cf">Tenant isolation · Row-Level Security</text>
+  </g>
+  <text x="550" y="226" text-anchor="middle" class="mono" fill="#93b9c4" font-size="11.5" letter-spacing="1.1">7 LANGUAGES  /  11 UI DESIGNS</text>
+</svg>

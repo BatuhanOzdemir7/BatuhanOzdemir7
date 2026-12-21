@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="716" viewBox="0 0 560 716" role="img" aria-label="Project portfolio: Blockchain Data Structure Analysis, FISH#NET, Nanarname, SalaşDönerciSim">
+ <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0c1c28"/><stop offset="1" stop-color="#0d2930"/></linearGradient><pattern id="tile" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#234450" stroke-width=".65"/></pattern></defs>
+ <style>.sans{font-family:Arial,Helvetica,sans-serif}.mono{font-family:Consolas,'Liberation Mono',monospace}</style>
+ <g transform="translate(10 0)">
+   <rect x="1" y="1" width="538" height="166" rx="13" fill="url(#bg)" stroke="#315867" stroke-width="1.6"/>
+   <rect x="2" y="2" width="536" height="164" rx="12" fill="url(#tile)" opacity=".46"/>
+   <path d="M16 17H50M490 17H524M16 151H50M490 151H524" stroke="#70f1e1" stroke-opacity=".65" stroke-width="1.6"/>
+   <g transform="translate(270 32)" color="#70f1e1"><g fill="none" stroke="currentColor" stroke-width="1.8"><path d="M-17 4L0-13L17 4L0 15ZM-17 4H17M0-13V15"/><circle cx="0" cy="-13" r="3" fill="#80fff0"/><circle cx="-17" cy="4" r="3" fill="#80fff0"/><circle cx="17" cy="4" r="3" fill="#80fff0"/><circle cx="0" cy="15" r="3" fill="#80fff0"/></g></g>
+   <text x="270" y="73" text-anchor="middle" font-size="22" class="sans" font-weight="700" fill="#f2faff">Blockchain Data Structure Analysis</text>
+   <text x="270" y="99" text-anchor="middle" font-size="16" class="sans" fill="#bdd3dd">Wallet transaction graph engine, fund-flow tracing</text>
+   <text x="270" y="119" text-anchor="middle" font-size="16" class="sans" fill="#bdd3dd">and interactive Merkle tree verification.</text>
+   <text x="270" y="147" text-anchor="middle" font-size="11.5" class="mono" letter-spacing=".6" fill="#70f1e1">C#  /  .NET  /  ANGULAR  /  DOCKER</text>
+   </g>
+<g transform="translate(10 180)">
+   <rect x="1" y="1" width="538" height="166" rx="13" fill="url(#bg)" stroke="#315867" stroke-width="1.6"/>
+   <rect x="2" y="2" width="536" height="164" rx="12" fill="url(#tile)" opacity=".46"/>
+   <path d="M16 17H50M490 17H524M16 151H50M490 151H524" stroke="#83d7ff" stroke-opacity=".65" stroke-width="1.6"/>
+   <g transform="translate(270 32)" color="#83d7ff"><g fill="none" stroke="currentColor" stroke-width="1.8"><path d="M-8-11L-21 0L-8 11M8-11L21 0L8 11M5-15L-5 15"/></g></g>
+   <text x="270" y="73" text-anchor="middle" font-size="25" class="sans" font-weight="700" fill="#f2faff">FISH#NET</text>
+   <text x="270" y="99" text-anchor="middle" font-size="16" class="sans" fill="#bdd3dd">Modular REST APIs and criteria-based data queries</text>
+   <text x="270" y="119" text-anchor="middle" font-size="16" class="sans" fill="#bdd3dd">with a dynamic Angular frontend.</text>
+   <text x="270" y="147" text-anchor="middle" font-size="11.5" class="mono" letter-spacing=".6" fill="#83d7ff">JAVA  /  SPRING BOOT  /  ANGULAR</text>
+   </g>
+<g transform="translate(10 360)">
+   <rect x="1" y="1" width="538" height="166" rx="13" fill="url(#bg)" stroke="#315867" stroke-width="1.6"/>
+   <rect x="2" y="2" width="536" height="164" rx="12" fill="url(#tile)" opacity=".46"/>
+   <path d="M16 17H50M490 17H524M16 151H50M490 151H524" stroke="#83d7ff" stroke-opacity=".65" stroke-width="1.6"/>
+   <g transform="translate(270 32)" color="#83d7ff"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="-18" y="-15" width="36" height="30" rx="4"/><path d="M-12 6L-7-4L-2 2L4-10L9 2L13-4"/></g></g>
+   <text x="270" y="73" text-anchor="middle" font-size="25" class="sans" font-weight="700" fill="#f2faff">Nanarname</text>
+   <text x="270" y="99" text-anchor="middle" font-size="16" class="sans" fill="#bdd3dd">AI-powered cinema reviews, real-time NLP</text>
+   <text x="270" y="119" text-anchor="middle" font-size="16" class="sans" fill="#bdd3dd">comment moderation and filtering.</text>
+   <text x="270" y="147" text-anchor="middle" font-size="11.5" class="mono" letter-spacing=".6" fill="#83d7ff">PYTHON  /  DJANGO  /  NLP  /  CI/CD</text>
+   </g>
+<g transform="translate(10 540)">
+   <rect x="1" y="1" width="538" height="166" rx="13" fill="url(#bg)" stroke="#315867" stroke-width="1.6"/>
+   <rect x="2" y="2" width="536" height="164" rx="12" fill="url(#tile)" opacity=".46"/>
+   <path d="M16 17H50M490 17H524M16 151H50M490 151H524" stroke="#70f1e1" stroke-opacity=".65" stroke-width="1.6"/>
+   <g transform="translate(270 32)" color="#70f1e1"><g fill="none" stroke="currentColor" stroke-width="1.8"><path d="M0-17L19-7V10L0 19L-19 10V-7ZM0 2V19M-19-7L0 2L19-7M0-17V2"/></g></g>
+   <text x="270" y="73" text-anchor="middle" font-size="25" class="sans" font-weight="700" fill="#f2faff">SalaşDönerciSim</text>
+   <text x="270" y="99" text-anchor="middle" font-size="16" class="sans" fill="#bdd3dd">Restaurant management simulation in development;</text>
+   <text x="270" y="119" text-anchor="middle" font-size="16" class="sans" fill="#bdd3dd">custom movement, NavMesh AI and 3D environments.</text>
+   <text x="270" y="147" text-anchor="middle" font-size="11.5" class="mono" letter-spacing=".6" fill="#70f1e1">C#  /  UNITY  /  NAVMESH</text>
+   </g>
+ </svg>
